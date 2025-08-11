@@ -1,0 +1,35 @@
+{
+  "files": {
+    "main.css": "/Rent-Car/static/css/main.5f9b34d9.css",
+    "main.js": "/Rent-Car/static/js/main.f40c0e29.js",
+    "static/media/remixicon.svg?t=1718271040674": "/Rent-Car/static/media/remixicon.f38690bdde29bddbc211.svg",
+    "static/media/remixicon.eot?t=1718271040674": "/Rent-Car/static/media/remixicon.d87042cf9a3f67d1cab2.eot",
+    "static/media/remixicon.ttf?t=1718271040674": "/Rent-Car/static/media/remixicon.88da6179288d7835c2f0.ttf",
+    "static/media/ava-1.jpg": "/Rent-Car/static/media/ava-1.c185d7723fe40ec46830.jpg",
+    "static/media/ava-3.jpg": "/Rent-Car/static/media/ava-3.1442075049ece43143f2.jpg",
+    "static/media/ava-2.jpg": "/Rent-Car/static/media/ava-2.11e918c656d0c7851624.jpg",
+    "static/media/ava-4.jpg": "/Rent-Car/static/media/ava-4.5f15524f7b3f80a834df.jpg",
+    "static/media/remixicon.woff?t=1718271040674": "/Rent-Car/static/media/remixicon.1bdc36c90398c9d667d1.woff",
+    "static/media/remixicon.woff2?t=1718271040674": "/Rent-Car/static/media/remixicon.8aece9ab0de67b79cfda.woff2",
+    "static/media/bmw-offer.png": "/Rent-Car/static/media/bmw-offer.ecfb9ac1bf7b5ef615a6.png",
+    "static/media/slider-2.jpg": "/Rent-Car/static/media/slider-2.4cd97469474175a97a63.jpg",
+    "static/media/slider-3.jpg": "/Rent-Car/static/media/slider-3.ed96ff21726e81c10f40.jpg",
+    "static/media/nissan-offer.png": "/Rent-Car/static/media/nissan-offer.6eddc86310b7cac538ae.png",
+    "static/media/toyota-offer-2.png": "/Rent-Car/static/media/toyota-offer-2.861de085d1c782df9e9d.png",
+    "static/media/offer-toyota.png": "/Rent-Car/static/media/offer-toyota.4b2435e447a7832d9f4a.png",
+    "static/media/mercedes-offer.png": "/Rent-Car/static/media/mercedes-offer.d177a4fe9e2002ddb24d.png",
+    "static/media/slider-1.jpg": "/Rent-Car/static/media/slider-1.df185de6fe26ce7346f2.jpg",
+    "static/media/drive.jpg": "/Rent-Car/static/media/drive.b72e6f2d1ccdbd6550a9.jpg",
+    "static/media/slick.svg": "/Rent-Car/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/Rent-Car/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/Rent-Car/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/Rent-Car/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/Rent-Car/index.html",
+    "main.5f9b34d9.css.map": "/Rent-Car/static/css/main.5f9b34d9.css.map",
+    "main.f40c0e29.js.map": "/Rent-Car/static/js/main.f40c0e29.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5f9b34d9.css",
+    "static/js/main.f40c0e29.js"
+  ]
+}
